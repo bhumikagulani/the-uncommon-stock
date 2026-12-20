@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE ALTERNATE EXCHANGE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/design.css" />
+</head>
+<body>
+  <!-- Sticky Refined Navigation Chrome -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#overview" class="brand" data-route="overview" aria-label="The Alternate Exchange Home">
+        <svg class="brand-emblem" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="23" height="23" stroke="currentColor" stroke-width="1.2" opacity="0.7" />
+          <path d="M14 6.5L21.5 20.5H6.5L14 6.5Z" stroke="currentColor" stroke-width="1.35" />
+          <line x1="9.8" y1="16" x2="18.2" y2="16" stroke="currentColor" stroke-width="1.1" />
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-name">THE ALTERNATE</span>
+          <span class="brand-sub">EXCHANGE</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#overview" class="nav-link active" data-route="overview">Overview</a>
+        <a href="#markets" class="nav-link" data-route="markets">Markets</a>
+        <a href="#ipos" class="nav-link" data-route="ipos">IPOs</a>
+        <a href="#funds" class="nav-link" data-route="funds">Funds &amp; Bonds</a>
+        <a href="#portfolio" class="nav-link" data-route="portfolio">Portfolio</a>
+        <a href="#reserves" class="nav-link" data-route="reserves">My Reserves</a>
+      </nav>
+
+      <div class="header-utils">
+        <button id="session-btn" class="session-pill" title="Advance simulated market session">
+          <span class="pulse-dot"></span>
+          <span id="session-text">Day 1 &middot; Open</span>
+        </button>
+
+        <div class="cash-readout">
+          <span class="cash-label">Available</span>
+          <span id="header-cash" class="cash-value tabular">₹10,00,000</span>
+        </div>
+
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="20" height="20">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Subtle Index Tape -->
+    <div class="index-tape">
+      <div id="index-tape-inner" class="index-tape-inner"></div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer hidden" aria-label="Mobile Navigation"></div>
+
+  <!-- Main Image-Led Editorial Viewport -->
+  <main id="app-view" class="app-view" tabindex="-1"></main>
+
+  <!-- Restrained Institutional Footer -->
+  <footer class="site-footer">
+    <span>THE ALTERNATE EXCHANGE &mdash; Independent Simulated Exchange</span>
+    <span>Fictional prices, securities &amp; disclosures only. All balances persist locally.</span>
+  </footer>
+
+  <!-- Toast Notice -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Clean Modular Scripts (works directly on file:// and http://) -->
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/rewards.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/detailViews.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
